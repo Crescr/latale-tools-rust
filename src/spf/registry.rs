@@ -188,8 +188,8 @@ impl SpfRegistry {
             ],
         },
         SpfRegistry {
-            file_id: 14,
-            name: "CVOICE",
+            file_id: 25,
+            name: "FREE",
             version: 2022091501,
             encoding: "GBK",
             include_dirs: &[
